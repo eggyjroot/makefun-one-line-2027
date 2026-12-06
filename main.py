@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Write this entry's one line to /output/entry.txt.
 
-Deterministic: writes the exact line bundled in entry.txt, so every run
-produces identical output. No network use. A length guard keeps the line
-inside the competition gate.
+The line is a bold 2027 call: banks and landlords adopt Bitcoin while
+denying they ever dismissed it. Deterministic: writes the exact line
+bundled in entry.txt, so every run produces identical output. No network
+use. A length guard keeps the line inside the competition gate.
 """
 from pathlib import Path
 

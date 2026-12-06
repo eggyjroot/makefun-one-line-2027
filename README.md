@@ -8,7 +8,7 @@ Entry for the make.fun bounty `u-coral-puffin-64-5894-one-line-2027-20187d89` ($
 
 One original line, judged head-to-head:
 
-> By Christmas 2027, your bank will offer a Bitcoin account, your landlord will accept rent in it, and both will deny ever calling it a scam.
+> By Christmas 2027, your bank will sell you a Bitcoin account, your landlord will take rent in it, and both will swear they never called it a scam.
 
 ## Run it
 
